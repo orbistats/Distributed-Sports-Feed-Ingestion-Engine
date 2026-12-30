@@ -1,0 +1,7 @@
+# Image prompts
+
+## Alternative README banner (1600×500)
+Create a premium enterprise developer-technology banner for “Distributed Sports Feed Ingestion Engine”. Deep navy #071426 background, cyan #00C2FF and lime #B6FF3B accents. Left third: crisp high-contrast title and subtitle “Reliable Ingestion · Normalization · Synchronization · Event Processing”. Right two-thirds: a clear pipeline diagram with sports source icons flowing through ingestion workers, schema validation, normalization, synchronization checkpoint, event broker, persistence and API consumers. Add observability traces and subtle stadium/data-grid texture. Flat 3D/vector hybrid, precise alignment, legible typography, generous spacing, no fake product UI, no performance claims, no third-party logos, no distorted brand marks. Orbistats brand text may be added in post-production using the official logo asset.
+
+## GitHub social preview (1280×640)
+Design a clean 2:1 GitHub social preview for an enterprise open-source engineering repository. Dark navy background with cyan/lime data-flow accents. Main headline: “Distributed Sports Feed Ingestion Engine”. Supporting line: “Async Workers • Idempotency • Checkpoints • Recovery”. Show a compact horizontal pipeline and small icons for source feeds, validation, event broker, storage and monitoring. Keep all text inside central safe area, strong contrast, no tiny labels, no logos except a reserved empty area for the official Orbistats logo, no fabricated metrics or claims.

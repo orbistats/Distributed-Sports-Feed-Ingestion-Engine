@@ -1,0 +1,19 @@
+{
+  "notice": "SYNTHETIC DEMO DATA \u2014 not Orbistats production data, not real fixtures",
+  "events": [
+    {
+      "source_event_id": "synthetic-cricket-001",
+      "sport": "cricket",
+      "event_type": "score_update",
+      "occurred_at": "2026-12-30T12:00:00Z",
+      "demo_note": "synthetic"
+    },
+    {
+      "source_event_id": "synthetic-football-001",
+      "sport": "football",
+      "event_type": "match_status",
+      "occurred_at": "2026-12-30T12:00:05Z",
+      "demo_note": "synthetic"
+    }
+  ]
+}

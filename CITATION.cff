@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this reference implementation, please cite it as below."
+title: "Distributed Sports Feed Ingestion Engine"
+type: software
+authors:
+  - family-names: "Orbistats Developer Resources"
+version: 0.1.0
+date-released: 2026-12-30
+url: https://orbistats.com/
